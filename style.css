@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: cursive;
+    background: pink;
+    color: black;
+    min-height: 100vh;
+}
+
+nav {
+    background: salmon;
+    padding: 1.1rem 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+    border-radius: 0 0 18px 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: underline;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.page {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+h1 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.intro img {
+    width: 110px;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.intro p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.card {
+    background: white;
+    border: 1px solid lightpink;
+    border-radius: 14px;
+    padding: 1.2rem 1.4rem;
+}
+
+.card h3 {
+    color: grey;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.6rem;
+}
+
+.card ul {
+    padding-left: 1.1rem;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.card.wide {
+    grid-column: span 2;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.links a {
+    background: salmon;
+    color: white;
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 0.35rem 1rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.links a:hover {
+    opacity: 0.85;
+}
+
+.typing {
+    color: red;
+    border-right: 2px solid red;
+    animation: blink 0.7s step-end infinite;
+}
+
+@keyframes blink {
+    0%, 100% { border-color: red; }
+    50%       { border-color: transparent; }
+}
+
+@media (max-width: 520px) {
+    .grid { grid-template-columns: 1fr; }
+    .card.wide { grid-column: span 1; }
+    .intro { flex-direction: column; text-align: center; }
+    nav { gap: 3rem; }
+    h1 { font-size: 1.6rem; }
+}
